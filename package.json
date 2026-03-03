@@ -1,0 +1,13 @@
+{
+  "name": "testing-framework-demo",
+  "version": "1.0.0",
+  "description": "Toy project demonstrating Vitest testing framework",
+  "main": "src/calculator.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "vitest": "^0.34.0"
+  },
+  "type": "module"
+}
